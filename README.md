@@ -83,17 +83,31 @@ Everything profiled for Runa is published on APIs.io rather than in this reposit
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Runa Webhooks](https://apis.io/asyncapis/runa/runa-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Runa Agentic Access](https://apis.io/agentic-access/runa/runa-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
+- [Balance](https://apis.io/schemas/runa/runa-balance/)
+- [Category](https://apis.io/schemas/runa/runa-category/)
+- [Country](https://apis.io/schemas/runa/runa-country/)
+- [CreateOrderRequest](https://apis.io/schemas/runa/runa-create-order-request/)
+- [EstimateOrderRequest](https://apis.io/schemas/runa/runa-estimate-order-request/)
 - [Runa Order](https://apis.io/schemas/runa/runa-order/)
+- [OrderEstimate](https://apis.io/schemas/runa/runa-order-estimate/)
+- [Pagination](https://apis.io/schemas/runa/runa-pagination/)
+- [Product](https://apis.io/schemas/runa/runa-product/)
 
 #### JSON Structure (1)
 
@@ -134,11 +148,12 @@ Postman and Open Collection request collections.
 - [Runa Payouts Balance Products API](https://apis.io/collections/runa/postman-runa-products-api/)
 - [Runa Payouts Balance Utilities API](https://apis.io/collections/runa/postman-runa-utilities-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Runa — jsonschema rules](https://apis.io/rules/runa/runa-jsonschema-spectral-rules/)
+- [Runa API Rules](https://apis.io/rules/runa/runa-rules/)
 - [Runa API Rules](https://apis.io/rules/runa/runa-spectral-rules/)
 
 #### Security (3)
@@ -172,24 +187,30 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.runa.io/)
+- [Documentation](https://developer.runa.io/)
+- [Getting started](https://developer.runa.io/docs/getting-started)
+- [API reference](https://developer.runa.io/welcome)
+- [Changelog](https://developer.runa.io/changelog/api)
 - [Blog](https://runa.io/blog/)
-- [Terms of service](https://runa.io/legal/)
-- [Privacy policy](https://runa.io/privacy-policy/)
+- [Compliance](https://trust.runa.io/)
+- [Terms of service](https://runa.io/terms-of-use)
+- [Privacy policy](https://runa.io/privacy)
+- [Status](https://status.runa.io/)
 
 ## API Evangelist rating
 
-**Kin Score 38.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 38.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 61.2 |
+| Contract quality | 68.6 |
 | Contract governance | 13.6 |
-| Operational transparency | 7.9 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 41.7 |
-| Access clarity | 28.9 |
+| Access clarity | 23.4 |
 
-**Agent readiness 35.2** — agent-ready
+**Agent readiness 35.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -212,8 +233,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 19.6** — Payments
+**Regulatory alignment 14.3** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/runa/](https://apis.io/providers/runa/).
 
